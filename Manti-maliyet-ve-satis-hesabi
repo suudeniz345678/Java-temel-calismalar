@@ -1,0 +1,39 @@
+import java.util.Scanner;
+public class manti {
+public static void main (String[] args) {
+Scanner scanner = new Scanner(System.in);
+System.out.println("-MANTI MALİYETİ HESAPLAYICI-");
+System.out.println("Kaç kg un kullandınız? =");
+double unMiktari = scanner.nextDouble();
+System.out.println("Kaç kg kıyma kullandınız? =");
+double kiymaMiktari = scanner.nextDouble();
+System.out.println("Kaç litre su kullandınız? =");
+double suMiktari = scanner.nextDouble();
+System.out.println("Kaç kg tuz kullandınız? =");
+double tuzMiktari = scanner.nextDouble();
+System.out.println("Kaç litre yağ kullandınız? =");
+double yagMiktari = scanner.nextDouble();
+System.out.println("Unun kg fiyatı nedir? =");
+double unFiyati = scanner.nextDouble();
+System.out.println("Kıymanın kg fiyatı nedir? =");
+double kiymaFiyati = scanner.nextDouble();
+System.out.println("Suyun litre fiyatı nedir? =");
+double suFiyati = scanner.nextDouble();
+System.out.println("Tuzun kilogram fiyatı nedir? =");
+double tuzFiyati = scanner.nextDouble();
+System.out.println("Yağın litre fiyatı nedir? =");
+double yagFiyati = scanner.nextDouble();
+System.out.println("Toplam kaç kilogram mantı çıktı? =");
+double mantiMiktari = scanner.nextDouble();
+System.out.println("Bir porsiyon kaç gram? =");
+double porsiyonMiktari = scanner.nextDouble();
+double toplamUcret = (unMiktari * unFiyati) + (kiymaMiktari * kiymaFiyati) + (suMiktari * suFiyati) + (yagMiktari * yagFiyati) + (tuzMiktari * tuzFiyati);
+double porsiyonSayisi = (mantiMiktari * 1000) / porsiyonMiktari;
+double porsiyonUcreti = toplamUcret / porsiyonSayisi;
+System.out.println("Toplam mantı miktarı=" + mantiMiktari + " kg");
+System.out.println("Toplam mantı maliyeti=" + toplamUcret + " TL");
+System.out.println("Toplam çıkan porsiyon sayısı=" + porsiyonSayisi);
+System.out.println("Bir porsiyon mantının maliyeti=" + porsiyonUcreti +" TL");
+scanner.close();
+}
+}
